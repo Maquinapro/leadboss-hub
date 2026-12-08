@@ -23,10 +23,11 @@ app/
     login/page.tsx
     clientes/
       page.tsx                → Listagem
-      novo/page.tsx           → Cadastro
+      novo/page.tsx           → Cadastro (com CPF/CNPJ e endereço completo)
       [id]/page.tsx           → Detalhe (4 abas: Dados, Pagamentos, Campanhas, Histórico)
     campanhas/page.tsx
     pagamentos/page.tsx       → Módulo de Recebimentos
+    despesas/page.tsx         → Módulo de Despesas (com valor pago no modal de baixa)
     configuracoes/page.tsx
 components/
   ClientePagamentos.tsx
@@ -37,8 +38,10 @@ components/
   Header.tsx
 
 ## Banco de dados (Supabase)
-Tabelas: planos, clientes, pagamentos, campanhas, atividades, configuracoes, contratos
-- configuracoes tem campo ultimo_numero_fatura (integer, default 549)
+Tabelas: planos, clientes, pagamentos, campanhas, atividades, configuracoes, contratos, despesas
+- configuracoes: campo ultimo_numero_fatura (integer, default 549)
+- clientes: campos cpf_cnpj, endereco, numero, complemento, bairro, cidade, estado, cep
+- despesas: campo valor_pago (numeric)
 
 ## Status atual
 - Site institucional: ✅ completo (plano Essencial R$949)
@@ -47,7 +50,9 @@ Tabelas: planos, clientes, pagamentos, campanhas, atividades, configuracoes, con
 - GTM + Meta Pixel: ✅ (GTM configurado externamente)
 - Recibo PDF: ✅ logo Leadboss Ads, nome fantasia, chave PIX
 - Fatura de cobrança: ✅ numerada sequencialmente a partir de 550
-- Módulo Recebimentos: ✅ (antes chamado Pagamentos)
+- Módulo Recebimentos: ✅
+- Módulo Despesas: ✅ com valor pago no modal de baixa
+- Cadastro clientes: ✅ CPF/CNPJ e endereço completo
 
 ## Pendências
 - Página /obrigado para conversões
