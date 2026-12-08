@@ -1,5 +1,13 @@
 # Leadboss Hub — Contexto do Projeto
 
+## Onde fica e como trabalhar
+
+- Pasta no Mac: `~/Projetos/leadboss/leadboss-hub`
+- GitHub: `Maquinapro/leadboss-hub` (privado)
+- Vercel: `leadboss-crm` e `leadboss-hub` (equipe maquinapros-projects). Os dois estão ligados ao GitHub: cada envio para a `main` publica sozinho.
+- Cópia temporária (worktree) para ajuste ou deploy: crie dentro de `~/Projetos/.temporario/` e remova com `git worktree remove` assim que o código estiver no GitHub e o deploy terminar. Nunca crie pastas soltas na pasta pessoal.
+- Antes de procurar outro projeto, leia `~/Projetos/MAPA.md`.
+
 ## Stack
 - Next.js 16.2.6 + TypeScript + Supabase + Vercel
 - Repositório: https://github.com/Maquinapro/leadboss-hub
